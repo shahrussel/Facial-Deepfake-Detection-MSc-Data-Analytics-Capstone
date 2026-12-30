@@ -1,0 +1,30 @@
+{
+  "best_model": "LogisticRegression",
+  "selection_criterion": "cv_roc_auc",
+  "best_cv_auc": 0.6941,
+  "best_test_auc": 0.6863,
+  "oof_tuned_threshold": 0.5247,
+  "ensemble_beat_best_single_cv": false,
+  "all_cv_scores": {
+    "LogisticRegression": 0.6941,
+    "RandomForest": 0.6739,
+    "XGBoost": 0.6596,
+    "XGBoostCalibrated": 0.671,
+    "LightGBM": 0.6387,
+    "Ensemble": 0.6591
+  },
+  "all_test_scores": {
+    "LogisticRegression": 0.6863,
+    "RandomForest": 0.6622,
+    "XGBoost": 0.6277,
+    "XGBoostCalibrated": 0.6268,
+    "LightGBM": 0.6354,
+    "Ensemble": 0.6495
+  },
+  "features": [
+    "ear_std",
+    "ear_min",
+    "lm_ratio_var"
+  ],
+  "git_commit": "12b8232"
+}

@@ -1,0 +1,14 @@
+{
+  "best_model": "LogisticRegression",
+  "features": [
+    "ear_std",
+    "ear_min",
+    "lm_ratio_var"
+  ],
+  "oof_tuned_threshold": 0.5247,
+  "cv_auc": 0.6941,
+  "test_auc": 0.6863,
+  "random_seed": 42,
+  "git_commit": "12b8232",
+  "saved_at": "2026-12-26T16:58:36.679311"
+}

@@ -1,0 +1,31 @@
+{
+  "run_timestamp": "2026-12-26T16:59:36.802958",
+  "random_seed": 42,
+  "features": [
+    "ear_std",
+    "ear_min",
+    "lm_ratio_var"
+  ],
+  "top_shap_feature": "lm_ratio_var",
+  "rf_shap_scale": "probability",
+  "xgb_shap_scale": "log_odds_margin",
+  "scale_warning": "RF SHAP values are in probability space while XGBoost native pred_contribs are in log-odds margin space; compare rankings rather than raw magnitudes.",
+  "rf_mean_shap": {
+    "ear_std": 0.03996,
+    "ear_min": 0.03766,
+    "lm_ratio_var": 0.09318
+  },
+  "xgb_mean_shap": {
+    "ear_std": 0.07733,
+    "ear_min": 0.10938,
+    "lm_ratio_var": 0.3807
+  },
+  "xgb_shap_method": "native_pred_contribs",
+  "plots_saved": [
+    "reports/figures/shap_rf_summary.png",
+    "reports/figures/shap_rf_bar.png",
+    "reports/figures/shap_rf_dependence_lm_ratio_var.png",
+    "reports/figures/shap_xgb_summary.png",
+    "reports/figures/shap_xgb_bar.png"
+  ]
+}

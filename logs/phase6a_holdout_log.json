@@ -1,0 +1,117 @@
+{
+  "run_timestamp": "2026-12-26T17:14:05.210626",
+  "split_strategy": "actor_disjoint_5fold_LOMO",
+  "scope_note": "Internal to FaceForensics++ c40 only; does not test external datasets (e.g. DFDC/Celeb-DF).",
+  "features": [
+    "ear_std",
+    "ear_min",
+    "lm_ratio_var"
+  ],
+  "manip_types": [
+    "Deepfakes",
+    "Face2Face",
+    "FaceSwap",
+    "NeuralTextures"
+  ],
+  "baseline_auc": 0.6622,
+  "mean_holdout_auc": 0.6766,
+  "generalisation_gap": 0.0144,
+  "results": [
+    {
+      "held_out_type": "Deepfakes",
+      "train_types": [
+        "Face2Face",
+        "FaceSwap",
+        "NeuralTextures"
+      ],
+      "auc": 0.7812,
+      "auc_std": 0.045,
+      "pr_auc": 0.7949,
+      "balanced_accuracy": 0.6775,
+      "f1": 0.7194,
+      "delta": 0.119,
+      "sample_fold_confusion_matrix": [
+        [
+          23,
+          17
+        ],
+        [
+          10,
+          30
+        ]
+      ]
+    },
+    {
+      "held_out_type": "Face2Face",
+      "train_types": [
+        "Deepfakes",
+        "FaceSwap",
+        "NeuralTextures"
+      ],
+      "auc": 0.7087,
+      "auc_std": 0.0202,
+      "pr_auc": 0.7183,
+      "balanced_accuracy": 0.65,
+      "f1": 0.6695,
+      "delta": 0.0465,
+      "sample_fold_confusion_matrix": [
+        [
+          23,
+          17
+        ],
+        [
+          12,
+          28
+        ]
+      ]
+    },
+    {
+      "held_out_type": "FaceSwap",
+      "train_types": [
+        "Deepfakes",
+        "Face2Face",
+        "NeuralTextures"
+      ],
+      "auc": 0.5916,
+      "auc_std": 0.0209,
+      "pr_auc": 0.6144,
+      "balanced_accuracy": 0.56,
+      "f1": 0.5398,
+      "delta": -0.0706,
+      "sample_fold_confusion_matrix": [
+        [
+          22,
+          18
+        ],
+        [
+          21,
+          19
+        ]
+      ]
+    },
+    {
+      "held_out_type": "NeuralTextures",
+      "train_types": [
+        "Deepfakes",
+        "Face2Face",
+        "FaceSwap"
+      ],
+      "auc": 0.625,
+      "auc_std": 0.0144,
+      "pr_auc": 0.653,
+      "balanced_accuracy": 0.595,
+      "f1": 0.5946,
+      "delta": -0.0372,
+      "sample_fold_confusion_matrix": [
+        [
+          24,
+          16
+        ],
+        [
+          18,
+          22
+        ]
+      ]
+    }
+  ]
+}

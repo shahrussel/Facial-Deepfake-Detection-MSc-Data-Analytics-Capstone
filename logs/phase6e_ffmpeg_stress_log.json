@@ -1,0 +1,54 @@
+{
+  "generated_at": "2026-12-26T17:34:09.898310",
+  "ffmpeg_path": "/opt/homebrew/bin/ffmpeg",
+  "backend": "opencv_haar_fallback",
+  "n_demo_clips_total": 15,
+  "n_demo_clips_transcoded_per_crf": 5,
+  "mean_latency_ms_per_frame": 32.63,
+  "crf_levels": [
+    23,
+    30,
+    40,
+    45
+  ],
+  "crf_summary": [
+    {
+      "crf": 23,
+      "n_clips": 5,
+      "mean_abs_prob_delta": 0.0,
+      "mean_abs_ear_std_drift": 0.0,
+      "mean_abs_lm_ratio_var_drift": 0.0,
+      "mean_size_ratio_vs_orig": 0.52,
+      "mean_face_detection_rate": 1.0
+    },
+    {
+      "crf": 30,
+      "n_clips": 5,
+      "mean_abs_prob_delta": 0.0,
+      "mean_abs_ear_std_drift": 0.0,
+      "mean_abs_lm_ratio_var_drift": 0.0,
+      "mean_size_ratio_vs_orig": 0.234,
+      "mean_face_detection_rate": 1.0
+    },
+    {
+      "crf": 40,
+      "n_clips": 5,
+      "mean_abs_prob_delta": 0.0,
+      "mean_abs_ear_std_drift": 0.0,
+      "mean_abs_lm_ratio_var_drift": 0.0,
+      "mean_size_ratio_vs_orig": 0.099,
+      "mean_face_detection_rate": 1.0
+    },
+    {
+      "crf": 45,
+      "n_clips": 5,
+      "mean_abs_prob_delta": 0.0,
+      "mean_abs_ear_std_drift": 0.0,
+      "mean_abs_lm_ratio_var_drift": 0.0,
+      "mean_size_ratio_vs_orig": 0.066,
+      "mean_face_detection_rate": 1.0
+    }
+  ],
+  "demo_features_csv": "logs/demo_features_v3.csv",
+  "plot": "reports/figures/ffmpeg_crf_stress.png"
+}

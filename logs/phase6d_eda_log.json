@@ -1,0 +1,14 @@
+{
+  "run_timestamp": "2026-12-26T17:14:16.408025",
+  "features": [
+    "ear_std",
+    "ear_min",
+    "lm_ratio_var"
+  ],
+  "plots_saved": [
+    "reports/figures/eda_class_distribution.png",
+    "reports/figures/eda_feature_boxplots.png",
+    "reports/figures/eda_cohens_d_ranking.png",
+    "reports/figures/eda_correlation_heatmap.png"
+  ]
+}

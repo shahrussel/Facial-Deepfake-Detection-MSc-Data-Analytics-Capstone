@@ -1,0 +1,46 @@
+{
+  "run_timestamp": "2026-12-26T17:14:14.889717",
+  "features": [
+    "ear_std",
+    "ear_min",
+    "lm_ratio_var"
+  ],
+  "roc_data": {
+    "LogisticRegression": {
+      "auc": 0.6863,
+      "pr_auc": 0.8966,
+      "brier": 0.2197
+    },
+    "RandomForest": {
+      "auc": 0.6622,
+      "pr_auc": 0.8877,
+      "brier": 0.2107
+    },
+    "XGBoost": {
+      "auc": 0.6277,
+      "pr_auc": 0.8707,
+      "brier": 0.2247
+    },
+    "XGBoostCalibrated": {
+      "auc": 0.6268,
+      "pr_auc": 0.8639,
+      "brier": 0.1544
+    },
+    "LightGBM": {
+      "auc": 0.6354,
+      "pr_auc": 0.8707,
+      "brier": 0.222
+    },
+    "Ensemble": {
+      "auc": 0.6495,
+      "pr_auc": 0.8792,
+      "brier": 0.2167
+    }
+  },
+  "plots_saved": [
+    "reports/figures/roc_curves_all_models.png",
+    "reports/figures/pr_curves_all_models.png",
+    "reports/figures/calibration_curves_all_models.png",
+    "reports/figures/confusion_matrices_all_models.png"
+  ]
+}

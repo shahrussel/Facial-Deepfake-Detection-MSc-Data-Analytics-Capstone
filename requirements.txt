@@ -1,0 +1,30 @@
+# Core modeling, statistics & evaluation
+numpy>=1.23
+pandas>=1.5
+scipy>=1.9
+statsmodels>=0.14
+scikit-learn>=1.2
+xgboost>=1.7
+lightgbm>=4.0
+shap>=0.41
+imbalanced-learn>=0.10
+joblib>=1.2
+pyarrow>=12.0
+
+# Visualization & CLI
+matplotlib>=3.6
+seaborn>=0.12
+plotly>=5.14
+tqdm>=4.65
+streamlit>=1.28
+
+# Video ETL & Phase 3 CPU extractor (optional for CSV-only mode)
+opencv-python-headless==4.10.0.84
+mediapipe>=0.10
+imutils>=0.5
+# Legacy thesis ETL only:
+# dlib==19.24.6
+
+# Testing & linting
+pytest>=7.4
+ruff>=0.4

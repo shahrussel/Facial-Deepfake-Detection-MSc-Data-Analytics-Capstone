@@ -1,0 +1,140 @@
+{
+  "generated_at": "2026-12-26T17:31:36.869305",
+  "model": "LogisticRegression",
+  "threshold": 0.5247,
+  "n_test": 200,
+  "overall_error_rate": 0.33,
+  "by_manipulation_type": {
+    "Deepfakes": {
+      "n_test": 40,
+      "accuracy": 0.825,
+      "error_rate": 0.175,
+      "n_fp": 0,
+      "n_fn": 7,
+      "mean_pred_prob": 0.6016,
+      "std_pred_prob": 0.093
+    },
+    "Face2Face": {
+      "n_test": 40,
+      "accuracy": 0.775,
+      "error_rate": 0.225,
+      "n_fp": 0,
+      "n_fn": 9,
+      "mean_pred_prob": 0.5774,
+      "std_pred_prob": 0.1207
+    },
+    "FaceSwap": {
+      "n_test": 40,
+      "accuracy": 0.625,
+      "error_rate": 0.375,
+      "n_fp": 0,
+      "n_fn": 15,
+      "mean_pred_prob": 0.5237,
+      "std_pred_prob": 0.1582
+    },
+    "NeuralTextures": {
+      "n_test": 40,
+      "accuracy": 0.625,
+      "error_rate": 0.375,
+      "n_fp": 0,
+      "n_fn": 15,
+      "mean_pred_prob": 0.5342,
+      "std_pred_prob": 0.1434
+    },
+    "original": {
+      "n_test": 40,
+      "accuracy": 0.5,
+      "error_rate": 0.5,
+      "n_fp": 20,
+      "n_fn": 0,
+      "mean_pred_prob": 0.4701,
+      "std_pred_prob": 0.1739
+    }
+  },
+  "top_5_false_positives": [
+    {
+      "video_id": "938",
+      "manipulation_type": "original",
+      "y_prob": 0.694,
+      "ear_std": 0.0312,
+      "ear_min": 0.2091,
+      "lm_ratio_var": 3.051847192389142e-05
+    },
+    {
+      "video_id": "982",
+      "manipulation_type": "original",
+      "y_prob": 0.6928,
+      "ear_std": 0.0267,
+      "ear_min": 0.1957,
+      "lm_ratio_var": 7.179431163901926e-05
+    },
+    {
+      "video_id": "97",
+      "manipulation_type": "original",
+      "y_prob": 0.6733,
+      "ear_std": 0.0309,
+      "ear_min": 0.1661,
+      "lm_ratio_var": 7.136331860233622e-05
+    },
+    {
+      "video_id": "716",
+      "manipulation_type": "original",
+      "y_prob": 0.6285,
+      "ear_std": 0.0375,
+      "ear_min": 0.1564,
+      "lm_ratio_var": 9.079132548940124e-05
+    },
+    {
+      "video_id": "254",
+      "manipulation_type": "original",
+      "y_prob": 0.6236,
+      "ear_std": 0.0349,
+      "ear_min": 0.2394,
+      "lm_ratio_var": 0.0001182685583357
+    }
+  ],
+  "top_5_false_negatives": [
+    {
+      "video_id": "706_479",
+      "manipulation_type": "NeuralTextures",
+      "y_prob": 0.1543,
+      "ear_std": 0.0964,
+      "ear_min": 0.1337,
+      "lm_ratio_var": 0.0004405463642647
+    },
+    {
+      "video_id": "999_960",
+      "manipulation_type": "FaceSwap",
+      "y_prob": 0.1694,
+      "ear_std": 0.0663,
+      "ear_min": 0.1895,
+      "lm_ratio_var": 0.0006547868623438
+    },
+    {
+      "video_id": "960_999",
+      "manipulation_type": "FaceSwap",
+      "y_prob": 0.1828,
+      "ear_std": 0.0488,
+      "ear_min": 0.2121,
+      "lm_ratio_var": 0.0007692865798085
+    },
+    {
+      "video_id": "760_611",
+      "manipulation_type": "FaceSwap",
+      "y_prob": 0.1894,
+      "ear_std": 0.0527,
+      "ear_min": 0.1635,
+      "lm_ratio_var": 0.0007206008363472
+    },
+    {
+      "video_id": "892_112",
+      "manipulation_type": "NeuralTextures",
+      "y_prob": 0.2063,
+      "ear_std": 0.1115,
+      "ear_min": 0.0807,
+      "lm_ratio_var": 0.0001763339355851
+    }
+  ],
+  "key_takeaway": "FaceSwap and NeuralTextures typically exhibit higher false-negative rates because their geometry/eye-aperture profiles overlap more closely with authentic clips under c40 compression.",
+  "plot": "reports/figures/failure_analysis_by_type.png"
+}

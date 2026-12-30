@@ -1,0 +1,68 @@
+{
+  "run_timestamp": "2026-12-26T17:14:09.976682",
+  "features": [
+    "ear_std",
+    "ear_min",
+    "lm_ratio_var"
+  ],
+  "feature_stds": {
+    "ear_std": 0.01757,
+    "ear_min": 0.04853,
+    "lm_ratio_var": 0.000181
+  },
+  "n_trials_per_level": 20,
+  "baseline_auc": 0.6622,
+  "degradation_threshold_fraction": null,
+  "limitation_note": "Gaussian noise on features is a proxy, not real H.264/H.265 re-compression.",
+  "stress_results": [
+    {
+      "noise_fraction": 0.0,
+      "mean_auc": 0.6622,
+      "std_auc": 0.0,
+      "delta": 0.0
+    },
+    {
+      "noise_fraction": 0.2,
+      "mean_auc": 0.6485,
+      "std_auc": 0.0153,
+      "delta": -0.0136
+    },
+    {
+      "noise_fraction": 0.4,
+      "mean_auc": 0.6336,
+      "std_auc": 0.0231,
+      "delta": -0.0286
+    },
+    {
+      "noise_fraction": 0.6,
+      "mean_auc": 0.6108,
+      "std_auc": 0.0331,
+      "delta": -0.0514
+    },
+    {
+      "noise_fraction": 0.8,
+      "mean_auc": 0.6099,
+      "std_auc": 0.0363,
+      "delta": -0.0523
+    },
+    {
+      "noise_fraction": 1.0,
+      "mean_auc": 0.6022,
+      "std_auc": 0.038,
+      "delta": -0.06
+    },
+    {
+      "noise_fraction": 1.5,
+      "mean_auc": 0.5801,
+      "std_auc": 0.0486,
+      "delta": -0.0821
+    },
+    {
+      "noise_fraction": 2.0,
+      "mean_auc": 0.5648,
+      "std_auc": 0.0369,
+      "delta": -0.0973
+    }
+  ],
+  "plot": "reports/figures/compression_stress_auc_curve.png"
+}
