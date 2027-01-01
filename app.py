@@ -103,10 +103,14 @@ def compute_real_oof_and_test_curves() -> dict | None:
     y_train = (df_train[LABEL_COL].values == POSITIVE_CLASS).astype(int)
     groups_train = build_actor_groups(df_train)
 
+    import copy
     oof_prob = np.zeros(len(df_train), dtype=float)
     cv = StratifiedGroupKFold(n_splits=CV_FOLDS)
     for tr_f, va_f in cv.split(X_train, y_train, groups_train):
-        est = clone(_model)
+        try:
+            est = clone(_model)
+        except Exception:
+            est = copy.deepcopy(_model)
         est.fit(X_train[tr_f], y_train[tr_f])
         oof_prob[va_f] = est.predict_proba(X_train[va_f])[:, 1]
 
